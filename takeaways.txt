@@ -1,0 +1,16 @@
+1. Product Price Trend:
+
+AetherController Elite price decreased by 26.8% from 81.90 to 59.99 over 14 days.
+
+2. Price Index by Website:
+
+The price index starts at 100 and tracks the average price movement of ecommerce products.
+
+3. Biggest Price Changes:
+
+AetherController Elite had the biggest price drop of 26.8%, and no product had a price rise of 
+10% or more.
+
+4. Daily Price Changes:
+
+The chart shows the number of products whose prices changed each day.

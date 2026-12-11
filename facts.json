@@ -1,0 +1,22 @@
+{
+  "period_start": "2026-11-20",
+  "period_end": "2026-12-03",
+  "days": 14,
+  "threshold": 10,
+  "sources": {
+    "ecommerce": {
+      "products": 16,
+      "average_price": 245.2,
+      "price_drops": 1,
+      "price_rises": 0,
+      "new_products": 0,
+      "removed_products": 0,
+      "biggest_drop": {
+        "product": "AetherController Elite",
+        "change_pct": -26.8,
+        "old_price": 81.9,
+        "new_price": 59.99
+      }
+    }
+  }
+}
